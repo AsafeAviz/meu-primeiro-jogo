@@ -1,6 +1,9 @@
 # Visual Studio 2015 user specific files
 .vs/
 
+#temporary
+*.tmp
+*.
 # Compiled Object files
 *.slo
 *.lo
