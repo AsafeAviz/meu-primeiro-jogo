@@ -3,7 +3,10 @@
 
 #temporary
 *.tmp
-*.
+*.temp
+*.smp
+Temp/
+
 # Compiled Object files
 *.slo
 *.lo
